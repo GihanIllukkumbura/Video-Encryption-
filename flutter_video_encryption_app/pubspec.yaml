@@ -1,0 +1,37 @@
+name: video_encryption_research
+description: Research implementation of video encryption on mobile devices
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core dependencies
+  cupertino_icons: ^1.0.2
+
+  # Video handling
+  video_player: ^2.8.1
+  image_picker: ^1.0.7
+  file_picker: ^6.1.1
+
+  # Storage and state
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+
+  # UI components
+  flutter_spinkit: ^5.2.0
+
+  # Utilities
+  crypto: ^3.0.3 # For cryptographic primitives only
+  pointycastle: ^3.7.3 # For AES implementation
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
